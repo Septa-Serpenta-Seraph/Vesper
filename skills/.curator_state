@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/home/lumi/.hermes/profiles/vesper/logs/curator/20261128-052632",
+  "last_run_at": "2026-11-28T05:26:32.180222+00:00",
+  "last_run_duration_seconds": 39.884382,
+  "last_run_summary": "auto: 5 archived, 1 reactivated; llm: Nous Portal didn't answer after 5 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.\n\nProvider said: HTTP 404:…",
+  "last_run_summary_shown_at": "2026-10-03T01:27:15.119619+00:00",
+  "paused": false,
+  "run_count": 28
+}
