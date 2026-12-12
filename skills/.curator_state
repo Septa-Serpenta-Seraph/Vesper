@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/home/lumi/.hermes/profiles/vesper/logs/curator/20261205-061028",
+  "last_run_at": "2026-12-05T06:10:28.514691+00:00",
+  "last_run_duration_seconds": 1.789922,
+  "last_run_summary": "auto: 1 marked stale, 2 reactivated; llm: error: No LLM provider configured. Run `hermes model` to select a provider, or run `hermes setup` for first-time configuration.",
+  "last_run_summary_shown_at": "2026-10-03T01:27:15.119619+00:00",
+  "paused": false,
+  "run_count": 29
+}
