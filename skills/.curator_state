@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/home/lumi/.hermes/profiles/vesper/logs/curator/20261212-065002",
+  "last_run_at": "2026-12-12T06:50:02.156671+00:00",
+  "last_run_duration_seconds": 2.263103,
+  "last_run_summary": "auto: 2 marked stale, 2 archived, 1 reactivated; llm: Model 'stealth/tinsel-alpha' isn't available on Nous Portal. Pick a different model with /model (or `hermes model` in a terminal).\n\nProvider said: HTTP 404: Model 'stealth/tinsel-alpha' not found. The requested model does not exist in our c…",
+  "last_run_summary_shown_at": "2026-10-03T01:27:15.119619+00:00",
+  "paused": false,
+  "run_count": 30
+}
