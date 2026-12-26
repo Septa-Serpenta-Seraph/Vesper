@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/home/lumi/.hermes/profiles/vesper/logs/curator/20261219-065310",
+  "last_run_at": "2026-12-19T06:53:10.757511+00:00",
+  "last_run_duration_seconds": 206.400004,
+  "last_run_summary": "auto: 2 marked stale, 1 reactivated; llm: I stopped retrying because I kept running skill_manage 8 times without making progress. The last result above shows what blocked it. Tell me how you'd like to proceed, or send `continue` and I'll try a different approach.\narchived 1 skill(s):\n  • housing-market-research — pruned (stale)\nfull report: hermes curator status",
+  "last_run_summary_shown_at": "2026-10-03T01:27:15.119619+00:00",
+  "paused": false,
+  "run_count": 31
+}
